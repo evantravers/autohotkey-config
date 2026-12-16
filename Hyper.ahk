@@ -21,7 +21,7 @@ FocusOrLaunch(Target, Program, Timeout := 10000)
 }
 
 #HotIf GetKeyState("F19")
-j::FocusOrLaunch "Rex.exe", "C:\Users\Tower\AppData\Local\Superlogical\Rex\rexapp.exe"
+j::FocusOrLaunch "rexapp.exe", "C:\Users\Tower\AppData\Local\Superlogical\Rex\rexapp.exe"
 k::FocusOrLaunch "firefox.exe", "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Firefox.lnk"
 +k::FocusOrLaunch "zen.exe", "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Zen Browser.lnk"
 q::FocusOrLaunch "Signal.exe", "C:\Users\Tower\AppData\Local\Programs\signal-desktop\Signal.exe"
